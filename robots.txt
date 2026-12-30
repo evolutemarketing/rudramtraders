@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rudramtraders.in/sitemap.xml
